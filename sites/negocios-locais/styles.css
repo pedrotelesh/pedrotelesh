@@ -29,6 +29,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4.75rem;
 }
 
 body {
@@ -94,18 +95,22 @@ img {
   transform: translateY(0);
 }
 
-.header,
 .container {
   width: min(calc(100% - 2.5rem), 1200px);
   margin: 0 auto;
 }
 
 .header {
+  position: sticky;
+  top: -1.5rem;
+  z-index: 15;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 1.5rem;
-  padding: 2.5rem 0;
+  padding: 2.5rem max(1.25rem, calc((100% - 1200px) / 2)) 1rem;
+  margin-bottom: 1.5rem;
+  background: var(--white);
 }
 
 .site-name {
@@ -977,13 +982,14 @@ textarea:focus {
 }
 
 @media (max-width: 600px) {
-  .header,
   .container {
     width: min(calc(100% - 2rem), 1200px);
   }
 
   .header {
-    padding: 1.25rem 0;
+    top: -0.5rem;
+    padding: 1.25rem 1rem 0.75rem;
+    margin-bottom: 0.5rem;
   }
 
   .site-name {
