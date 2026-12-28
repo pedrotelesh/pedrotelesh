@@ -10,7 +10,7 @@
 
 .projetos .subtitulo {
   max-width: 6ch;
-  color: #000;
+  color: #fff;
 }
 
 .projetos-texto {
@@ -33,7 +33,7 @@
 }
 
 .projetos-item {
-  flex: 1;
+  flex: 1 1 100%;
   background: #000;
   padding: 20px;
   border-radius: 4px;
@@ -76,9 +76,6 @@
     grid-template-columns: minmax(0, 1fr);
     padding: 60px 20px;
     gap: 40px;
-  }
-  .projetos .subtitulo {
-    color: #fff;
   }
   .projetos-texto {
     font-size: 1.125rem;
