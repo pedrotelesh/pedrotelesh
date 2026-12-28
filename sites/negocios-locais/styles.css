@@ -355,6 +355,10 @@ img {
   padding-bottom: clamp(6rem, 12vw, 8.4rem);
 }
 
+.project + .project .project-container {
+  padding-top: 0;
+}
+
 .project-case {
   justify-self: start;
   width: min(100%, 25rem);
