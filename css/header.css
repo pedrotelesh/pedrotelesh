@@ -102,42 +102,13 @@
 @media (max-width: 768px) {
     .header {
         top: 0;
-        flex-wrap: wrap;
-        gap: 12px;
         padding: 12px 20px;
         margin-bottom: 0;
     }
     .header h1 {
         font-size: 1.75rem;
     }
-    .header-right {
-        display: contents;
-    }
     .header nav {
-        order: 1;
-        width: 100%;
-        overflow-x: auto;
-        scrollbar-width: none;
-    }
-    .nav-list {
-        flex-wrap: nowrap;
-        justify-content: space-between;
-        gap: 6px;
-    }
-    .nav-list a {
-        padding: 6px 8px;
-        font-size: 0.875rem;
-        background-color: #f5f5f5;
-        border-radius: 4px;
-    }
-    .nav-list a::after {
         display: none;
-    }
-}
-
-@media (max-width: 468px) {
-    .nav-list a {
-        padding: 6px 0;
-        background-color: transparent;
     }
 }
